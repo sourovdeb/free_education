@@ -22,7 +22,7 @@ Affinity's current scripting feature is beta and must be enabled in Settings →
 - templates/travel-city.svg uses the supplied Florence example still. Replace it with a frame from your visit.
 - The city and headline text is a sample. Edit it for each video.
 
-The SVG files are 1280 × 720. Design copy sits away from the player duration corner. See the prompts for a short request to each app's AI.
+The SVG files are 1280 × 720. The bundled tutorial SVG embeds sample crops from the supplied image. The GitHub copies use replaceable photo boxes to keep them compact. Design copy sits away from the player duration corner. See the prompts for a short request to each app's AI.
 
 ## Prompts
 
