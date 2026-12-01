@@ -1,0 +1,12 @@
+{
+  "category": "teaching",
+  "status": "reference_only",
+  "topic": "Checking meaning",
+  "headline": "Ask a CCQ",
+  "video_title": "How to check meaning with concept checking questions",
+  "examples": [
+    {"label": "Target sentence", "text": "I’m working."},
+    {"label": "Ask", "text": "Is it happening now?"}
+  ],
+  "source_note": "Sample teacher training thumbnail. A lesson should demonstrate the question."
+}
