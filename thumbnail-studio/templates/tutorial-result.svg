@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>Tutorial Result Thumbnail Template</title>
+<desc>Replace the two example images. Edit text and logo.</desc>
+<rect id="Left panel" width="450" height="720" fill="#10151C"/>
+<rect id="Finished result — replace" x="450" y="0" width="830" height="720" fill="#39434b"/><text x="462" y="36" fill="#FFF9EC" font-family="Arial,sans-serif" font-size="24">REPLACE WITH YOUR FRAME</text>
+<rect id="Divider" x="446" width="4" height="720" fill="#8FE8F0"/>
+<rect id="Logo placeholder" x="54" y="55" width="52" height="52" rx="12" fill="#292F37" stroke="#8FE8F0" stroke-width="2"/>
+<text id="Product name" x="120" y="91" fill="#8FE8F0" font-family="Arial,sans-serif" font-size="29" font-weight="700">PRODUCT NAME</text>
+<text id="Tutorial headline line 1" x="53" y="203" fill="#FFF9EC" font-family="Arial,sans-serif" font-size="59" font-weight="700">REVEAL</text>
+<text id="Tutorial headline line 2" x="53" y="269" fill="#FFF9EC" font-family="Arial,sans-serif" font-size="59" font-weight="700">TEXTURE</text>
+<rect id="Before or reference — replace" x="53" y="430" width="344" height="225" fill="#39434b"/><text x="65" y="466" fill="#FFF9EC" font-family="Arial,sans-serif" font-size="24">REPLACE WITH YOUR FRAME</text>
+<rect id="Inset frame" x="52" y="429" width="346" height="227" fill="none" stroke="#8FE8F0" stroke-width="3"/>
+<rect id="Reference label panel" x="62" y="440" width="92" height="36" rx="8" fill="#10151C"/>
+<text id="Reference label" x="72" y="466" fill="#FFF9EC" font-family="Arial,sans-serif" font-size="20" font-weight="700">COLOR</text>
+<rect id="Result label panel" x="472" y="45" width="85" height="38" rx="9" fill="#8FE8F0"/>
+<text id="Result label" x="482" y="72" fill="#10151C" font-family="Arial,sans-serif" font-size="21" font-weight="700">B&amp;W</text>
+<path id="Direction arrow" d="M409 548 H472 M466 538 L480 548 L466 558" fill="none" stroke="#8FE8F0" stroke-width="5"/>
+</svg>

@@ -1,0 +1,7 @@
+Import the supplied SVG as an editable 1280 × 720 design.
+Keep each photo, label, headline, accent, divider, and inset separate.
+Do not flatten the imported SVG.
+Tutorial: show the actual result, exact software name, real logo, and verified comparison.
+Travel: show one real frame and a city/country location label.
+Use only supplied footage or images.
+Keep the final grouping simple and rename photo, headline, location, logo, and optional comparison layers.

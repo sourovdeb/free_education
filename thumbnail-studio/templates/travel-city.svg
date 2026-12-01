@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>City Travel Thumbnail Template</title>
+<desc>Replace the embedded example image. Edit the city and country text layers.</desc>
+<defs><linearGradient id="shade"><stop stop-color="#11191c" stop-opacity=".85"/><stop offset="1" stop-color="#11191c" stop-opacity="0"/></linearGradient></defs>
+<rect id="PLACEHOLDER PHOTO — replace with your visit" x="0" y="0" width="1280" height="720" fill="#39434b"/><text x="12" y="36" fill="#FFF9EC" font-family="Arial,sans-serif" font-size="24">REPLACE WITH YOUR FRAME</text>
+<rect id="Readability gradient" width="1280" height="720" fill="url(#shade)"/>
+<rect id="Accent rule" x="58" y="478" width="47" height="6" rx="3" fill="#FFD08A"/>
+<text id="Country label" x="58" y="540" fill="#FFD08A" font-family="Arial,sans-serif" font-size="33" font-weight="700" letter-spacing="2">ITALY</text>
+<text id="City name" x="55" y="638" fill="#FFF9EC" font-family="Georgia,serif" font-size="96" font-weight="700">FLORENCE</text>
+</svg>
